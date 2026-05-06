@@ -20,8 +20,8 @@ export function ProfileView({ user, onLogout, isLoading }) {
               </AvatarFallback>
             </Avatar>
           </div>
-          <CardTitle className="text-2xl">Hello, {user.username}!</CardTitle>
-          <CardDescription>Welcome back! Redirecting you to ChaiTube...</CardDescription>
+          <CardTitle className="text-2xl">ChaiAuth Profile</CardTitle>
+          <CardDescription>Welcome back, {user.username}! Redirecting you to ChaiTube...</CardDescription>
         </CardHeader>
         <CardContent className="space-y-4 pt-6 text-center">
           <div className="flex justify-center mb-2">

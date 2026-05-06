@@ -42,10 +42,10 @@ export function SignupForm({
       <form onSubmit={handleSubmit}>
         <FieldGroup>
           <div className="flex flex-col items-center gap-2 text-center">
-            <div className="flex size-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <GalleryVerticalEndIcon className="size-6" />
+            <div className="flex size-16 items-center justify-center rounded-xl overflow-hidden mb-2">
+              <img src="/logo.png" alt="ChaiAuth Logo" className="w-full h-full object-cover" />
             </div>
-            <h1 className="text-2xl font-bold tracking-tight">Create Account</h1>
+            <h1 className="text-2xl font-bold tracking-tight">Join ChaiAuth</h1>
             <p className="text-sm text-muted-foreground">
               Join us today and explore all features
             </p>
